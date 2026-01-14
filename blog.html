@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog page</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-[#F4F7FF] py-5">
+    <header class="mx-30 bg-white p-6 rounded-xl mt-10">
+      <nav class="flex justify-between items-center">
+        <div class="flex items-center">
+          <img class="w-10" src="./assets/logo.png" alt="" />
+          <h1 class="text-2xl">Dev<span class="font-bold">Board</span></h1>
+        </div>
+        <button id="back-btn" class="btn bg-blue-600 text-white font-bold">
+          Back to Desk
+        </button>
+      </nav>
+    </header>
+    <main class="mt-10">
+      <section>
+        <h1 class="text-center font-bold text-5xl">Blogs</h1>
+        <div>
+          <div class="mx-30 bg-white p-6 rounded-xl mt-10">
+            <h3
+              class="text-2xl font-bold border-b-2 border-dotted border-gray-500 pb-5"
+            >
+              Question-1: What are the different ways to select an element in
+              the DOM?
+            </h3>
+            <p class="text-gray-600 mt-5">
+              In the DOM, there are several ways to select elements. The most
+              common method is `document.getElementById()`, which selects a
+              single element by its unique ID. To select multiple elements by
+              their class, `document.getElementsByClassName()` can be used,
+              which returns an HTMLCollection of all elements with that class.
+              Similarly, `document.getElementsByTagName()` selects elements by
+              their tag name and also returns an HTMLCollection. For more
+              flexibility, `document.querySelector()` can be used to select the
+              first element that matches a CSS selector, while
+              `document.querySelectorAll()` returns a NodeList of all elements
+              matching the selector. Additionally, there are other methods like
+              `document.getElementsByName()` for elements with a specific name
+              attribute, or using properties like `element.children` and
+              `element.parentElement` to navigate through related elements.
+              These different methods allow developers to target elements in the
+              DOM efficiently depending on the situation.
+            </p>
+          </div>
+          <div class="mx-30 bg-white p-6 rounded-xl mt-10">
+            <h3
+              class="text-2xl font-bold border-b-2 border-dotted border-gray-500 pb-5"
+            >
+              Question 2: What is the difference between innerHTML, innerText,
+              and textContent?
+            </h3>
+            <p class="text-gray-600 mt-5">
+              innerHTML is a property that allows you to get or set the HTML
+              content of an element, meaning it can include tags and will render
+              them as HTML. innerText, on the other hand, retrieves or sets the
+              visible text content of an element, ignoring any hidden text but
+              taking CSS styling like display: none into account. textContent
+              retrieves or sets all the text content of an element, including
+              hidden text, but it treats everything as plain text and does not
+              parse HTML tags. In short, innerHTML works with HTML structure,
+              innerText gives the rendered visible text, and textContent gives
+              all the text in the element regardless of styling.
+            </p>
+          </div>
+          <div class="mx-30 bg-white p-6 rounded-xl mt-10">
+            <h3
+              class="text-2xl font-bold border-b-2 border-dotted border-gray-500 pb-5"
+            >
+              Question 3: What is event bubbling in the DOM?
+            </h3>
+            <p class="text-gray-600 mt-5">
+              Event bubbling is a mechanism in the DOM where an event triggered
+              on a child element automatically propagates upward through its
+              ancestors in the DOM tree until it reaches the root element. For
+              example, if you click a button inside a div, the click event first
+              fires on the button, then bubbles up to the parent div, and
+              continues up to the body and document. Event bubbling allows
+              parent elements to respond to events triggered on their children,
+              which is often used in event delegation.
+            </p>
+          </div>
+          <div class="mx-30 bg-white p-6 rounded-xl mt-10">
+            <h3
+              class="text-2xl font-bold border-b-2 border-dotted border-gray-500 pb-5"
+            >
+              Question 4: What is event delegation in the DOM?
+            </h3>
+            <p class="text-gray-600 mt-5">
+              Event delegation is a technique in the DOM where instead of
+              attaching event listeners to multiple child elements individually,
+              a single listener is attached to their parent element. The parent
+              element then handles events from its children by checking the
+              event.target property to determine which child triggered the
+              event. This approach is more efficient, especially for dynamic
+              elements added after page load, because it reduces memory usage
+              and the need to attach multiple listeners.
+            </p>
+          </div>
+          <div class="mx-30 bg-white p-6 rounded-xl mt-10">
+            <h3
+              class="text-2xl font-bold border-b-2 border-dotted border-gray-500 pb-5"
+            >
+              Question 5: How do you create, add, and remove elements using JavaScript?
+            </h3>
+            <p class="text-gray-600 mt-5">
+              
+In JavaScript, elements can be created using document.createElement(). For example, const div = document.createElement('div') creates a new <div> element. You can set its content using innerText, textContent, or innerHTML, and add classes or attributes using classList.add() or setAttribute(). To add the element to the DOM, you can use methods like appendChild(), prepend(), or insertBefore() on a parent element. To remove an element, you can use element.remove() to delete it directly, or parent.removeChild(element) to remove it through its parent.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="./script/blog.js"></script>
+  </body>
+</html>
